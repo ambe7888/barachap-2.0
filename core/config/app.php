@@ -160,7 +160,7 @@ return [
          */
         Spatie\Permission\PermissionServiceProvider::class,
         Mews\Purifier\PurifierServiceProvider::class,
-        \Paytabscom\Laravel_paytabs\PaypageServiceProvider::class,
+        // \Paytabscom\Laravel_paytabs\PaypageServiceProvider::class, // removed along with xgenious/paymentgateway
 
         /*
          * Application Service Providers...

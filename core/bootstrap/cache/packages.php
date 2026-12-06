@@ -1,4 +1,15 @@
 <?php return array (
+  'anandsiddharth/laravel-paytm-wallet' => 
+  array (
+    'aliases' => 
+    array (
+      'PaytmWallet' => 'Anand\\LaravelPaytmWallet\\Facades\\PaytmWallet',
+    ),
+    'providers' => 
+    array (
+      0 => 'Anand\\LaravelPaytmWallet\\PaytmWalletServiceProvider',
+    ),
+  ),
   'barryvdh/laravel-dompdf' => 
   array (
     'aliases' => 
@@ -33,33 +44,15 @@
       0 => 'Intervention\\Image\\ImageServiceProvider',
     ),
   ),
-  'jomweb/billplz-laravel' => 
-  array (
-    'aliases' => 
-    array (
-      'Billplz' => 'Billplz\\Laravel\\Billplz',
-    ),
-    'providers' => 
-    array (
-      0 => 'Billplz\\Laravel\\BillplzServiceProvider',
-    ),
-  ),
   'kreait/laravel-firebase' => 
   array (
-    'providers' => 
-    array (
-      0 => 'Kreait\\Laravel\\Firebase\\ServiceProvider',
-    ),
     'aliases' => 
     array (
       'Firebase' => 'Kreait\\Laravel\\Firebase\\Facades\\Firebase',
     ),
-  ),
-  'laravel/sail' => 
-  array (
     'providers' => 
     array (
-      0 => 'Laravel\\Sail\\SailServiceProvider',
+      0 => 'Kreait\\Laravel\\Firebase\\ServiceProvider',
     ),
   ),
   'laravel/sanctum' => 
@@ -105,29 +98,11 @@
       0 => 'Mews\\Purifier\\PurifierServiceProvider',
     ),
   ),
-  'mollie/laravel-mollie' => 
-  array (
-    'providers' => 
-    array (
-      0 => 'Mollie\\Laravel\\MollieServiceProvider',
-    ),
-    'aliases' => 
-    array (
-      'Mollie' => 'Mollie\\Laravel\\Facades\\Mollie',
-    ),
-  ),
   'nesbot/carbon' => 
   array (
     'providers' => 
     array (
       0 => 'Carbon\\Laravel\\ServiceProvider',
-    ),
-  ),
-  'nunomaduro/collision' => 
-  array (
-    'providers' => 
-    array (
-      0 => 'NunoMaduro\\Collision\\Adapters\\Laravel\\CollisionServiceProvider',
     ),
   ),
   'nunomaduro/termwind' => 
@@ -155,24 +130,6 @@
       0 => 'Propaganistas\\LaravelPhone\\PhoneServiceProvider',
     ),
   ),
-  'sharifur/payfast' => 
-  array (
-    'providers' => 
-    array (
-      0 => 'Billow\\PayfastServiceProvider',
-    ),
-  ),
-  'spatie/laravel-ignition' => 
-  array (
-    'aliases' => 
-    array (
-      'Flare' => 'Spatie\\LaravelIgnition\\Facades\\Flare',
-    ),
-    'providers' => 
-    array (
-      0 => 'Spatie\\LaravelIgnition\\IgnitionServiceProvider',
-    ),
-  ),
   'spatie/laravel-permission' => 
   array (
     'providers' => 
@@ -187,17 +144,6 @@
       0 => 'Spatie\\Sitemap\\SitemapServiceProvider',
     ),
   ),
-  'srmklive/paypal' => 
-  array (
-    'aliases' => 
-    array (
-      'PayPal' => 'Srmklive\\PayPal\\Facades\\PayPal',
-    ),
-    'providers' => 
-    array (
-      0 => 'Srmklive\\PayPal\\Providers\\PayPalServiceProvider',
-    ),
-  ),
   'stevebauman/location' => 
   array (
     'aliases' => 
@@ -209,40 +155,11 @@
       0 => 'Stevebauman\\Location\\LocationServiceProvider',
     ),
   ),
-  'tzsk/payu' => 
-  array (
-    'aliases' => 
-    array (
-      'Payu' => 'Tzsk\\Payu\\Facades\\Payu',
-    ),
-    'providers' => 
-    array (
-      0 => 'Tzsk\\Payu\\PayuServiceProvider',
-    ),
-  ),
-  'unicodeveloper/laravel-paystack' => 
-  array (
-    'aliases' => 
-    array (
-      'Paystack' => 'Unicodeveloper\\Paystack\\Facades\\Paystack',
-    ),
-    'providers' => 
-    array (
-      0 => 'Unicodeveloper\\Paystack\\PaystackServiceProvider',
-    ),
-  ),
   'xgenious/installer' => 
   array (
     'providers' => 
     array (
       0 => 'Xgenious\\Installer\\InstallerServiceProvider',
-    ),
-  ),
-  'xgenious/paymentgateway' => 
-  array (
-    'providers' => 
-    array (
-      0 => 'Xgenious\\Paymentgateway\\Providers\\PaymentgatewayServiceProvider',
     ),
   ),
   'xgenious/xgapiclient' => 

@@ -423,7 +423,10 @@ function get_language_by_slug($slug)
 }
 function site_currency_symbol($text = false)
 {
-    $all_currency = XgPaymentGateway::script_currency_list();
+    // shortcut: payment package removed (its GitHub repo is gone); restore it before enabling online payments
+    $all_currency = class_exists(XgPaymentGateway::class)
+        ? XgPaymentGateway::script_currency_list()
+        : ['XOF' => 'FCFA', 'XAF' => 'FCFA', 'EUR' => '€', 'USD' => '$'];
 
     $symbol = '$';
     $global_currency = get_static_option('site_global_currency');
