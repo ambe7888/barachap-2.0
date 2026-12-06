@@ -3,7 +3,8 @@ deployment:
   tasks:
     # 1. Définir le chemin vers le dossier racine de ton hébergement (souvent public_html)
     # Remplace 'ton_nom_utilisateur' par ton vrai nom d'utilisateur cPanel
-    - export DEPLOYPATH=/home/babishop/barachap
+    - export DEPLOYPATH=/home/mystorea/barachap.mystoreasap.com
+      
     
     # 2. Copier tous les fichiers du dépôt vers le dossier de déploiement
     - /bin/cp -R * $DEPLOYPATH
