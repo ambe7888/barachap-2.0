@@ -1,13 +1,8 @@
 ---
 deployment:
   tasks:
-    # 1. Définir le chemin vers le dossier racine de ton hébergement (souvent public_html)
-    # Remplace 'ton_nom_utilisateur' par ton vrai nom d'utilisateur cPanel
     - export DEPLOYPATH=/home/mystorea/barachap.mystoreasap.com
-      
-    
-    # 2. Copier tous les fichiers du dépôt vers le dossier de déploiement
-    - /bin/cp -R * $DEPLOYPATH
-    
-    # 3. (Optionnel) Vider le cache Laravel
-    # - /usr/local/bin/php $DEPLOYPATH/web/core/artisan optimize:clear
+    # Deploy only what the website needs: Flutter sources, docs and scripts stay out of the web root.
+    # .htaccess is listed explicitly because * skips dotfiles.
+    - /bin/cp -R index.php .htaccess assets core $DEPLOYPATH
+    # - /usr/local/bin/php $DEPLOYPATH/core/artisan optimize:clear

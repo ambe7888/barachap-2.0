@@ -497,8 +497,11 @@ class OrderController extends Controller
             'order_id' => 'required|integer'
         ]);
 
-        // payment status update after order create
-        $order_details = Order::find($request->order_id);
+        // payment status update after order create — only the order's owner may update it
+        // shortcut: the payment itself is not verified with the gateway (HMAC key ships in the APK), add server-side verification per gateway
+        $order_details = Order::where('id', $request->order_id)
+            ->where('user_id', Auth::guard('sanctum')->id())
+            ->first();
 
         if (empty($order_details)) {
             return response()->json([

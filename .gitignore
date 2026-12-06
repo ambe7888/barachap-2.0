@@ -41,3 +41,10 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
+
+# Runtime data: lives on the server, never in git
+core/storage/logs/*.log
+assets/uploads/*
+!assets/uploads/.htaccess
+!assets/uploads/no-image.png
+__MACOSX/

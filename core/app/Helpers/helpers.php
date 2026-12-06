@@ -52,14 +52,6 @@ function active_menu_frontend($url)
 
     return $url == request()->path() ? 'current-menu-item' : '';
 }
-function check_image_extension($file)
-{
-    $extension = strtolower($file->getClientOriginalExtension());
-    if ($extension != 'jpg' && $extension != 'jpeg' && $extension != 'png' && $extension = 'gif') {
-        return false;
-    }
-    return true;
-}
 function render_image_markup_by_attachment_id($id, $class = null, $size = 'full')
 {
     if (empty($id)){
