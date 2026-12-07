@@ -1,4 +1,4 @@
-String siteLink = 'https://barachap.babishop.ci';
+String siteLink = 'https://barachap.mystoreasap.com';
 
 String appLabel = 'BaraChap';
 String storeLabel = "BaraChap";
